@@ -76,3 +76,25 @@ query {
   }
 }
 ````
+
+Query for multiple events:
+````
+query {
+  events {
+    id
+    name
+    completed
+    eventDatetime
+    dogId
+      dog {
+        name
+        breed
+        age
+        userId
+        user {
+          name
+      }
+    }
+  }
+}
+````
