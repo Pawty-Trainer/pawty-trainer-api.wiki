@@ -11,9 +11,9 @@ mutation {
     user {
       id
       name
-      }
     }
   }
+}
 ````
 
 Create a dog:
@@ -35,8 +35,90 @@ mutation {
       user {
         id
         name
+      }
+    }
+  }
+}
+````
+
+Update a dog:
+````
+mutation {
+  updateDog(
+    input: { 
+      id: #{@dog.id}, 
+      name: "Fido", 
+      age: "3", 
+      breed: "Aussie"
+    }) {
+    dog {
+      id
+      user {
+        name
+    }
+      name
+      breed
+      age
+    }
+  }
+}
+````
+
+Create an event:
+````
+mutation {
+  createEvent(
+    input: {
+      name: "Potty training"
+      dogId: #{@dog.id}
+      completed: false
+      eventDatetime: "2021-08-27"
+    }
+  ) {
+    event {
+      id
+      dogId
+      dog {
+        id
+        name
+        breed
+        age
+        user {
+          name
+        }
+      }
+      name
+      completed
+      eventDatetime
+    }
+  }
+}
+````
+
+Update an event:
+````
+mutation {
+  updateEvent(
+    input: { 
+      id: #{@event.id}, 
+      name: "run", 
+      completed: false, 
+      eventDatetime: "2001-09-11"}) {
+      event {
+        id
+        name
+        completed
+        dogId
+        dog {
+          id
+          name
+          breed
+          age
+        user {
+          name
         }
       }
     }
   }
+}
 ````
