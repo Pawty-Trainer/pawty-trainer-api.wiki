@@ -64,6 +64,19 @@ mutation {
 }
 ````
 
+Delete a dog record:
+````
+mutation {
+  destroyDog(
+    input: {
+      id: #{@dog.id}
+    }
+  ) {
+      id
+    }
+}
+````
+
 Create an event:
 ````
 mutation {
@@ -120,5 +133,18 @@ mutation {
       }
     }
   }
+}
+````
+
+Destroy an event record:
+````
+mutation {
+  destroyEvent(
+    input: {
+      id: #{@event.id}
+    }
+  ) {
+      id
+    }
 }
 ````
