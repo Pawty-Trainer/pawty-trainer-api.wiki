@@ -15,3 +15,28 @@ mutation {
     }
   }
 ````
+
+Create a dog:
+````
+mutation {
+  createDog(
+    input: {
+      userId: #{user.id}
+      name: "Roger"
+      breed: "Poodle"
+      age: 9
+      }
+    ) {
+    dog {
+      id
+      name
+      breed
+      age
+      user {
+        id
+        name
+        }
+      }
+    }
+  }
+````
