@@ -3,7 +3,7 @@ Pawty Trainer Backend Wiki on GraphQL
 Query for one user:
 ````
 query {
- user(id: "#{@user.id}") {
+ user(id: "#{user.id}") {
     id
     name
     }
@@ -24,15 +24,15 @@ query {
 Query for one dog:
 ````
 query {
-  dog(id: "#{@dog.id}") {
+  dog(id: "#{dog.id}") {
     id
+    name
+    breed
+    age
     userId
     user {
       name
       }
-    name
-    breed
-    age
     }
   }
 ````
@@ -48,6 +48,28 @@ query {
     userId
     user {
       name
+      }
+    }
+  }
+````
+
+Query for one specific event:
+````
+query {
+  event(id: "#{event1.id}") {
+    id
+    dogId
+    dog {
+      name
+      breed
+      age
+      name
+      completed
+      eventDatetime
+      userId
+      user {
+        name
+        }
       }
     }
   }
