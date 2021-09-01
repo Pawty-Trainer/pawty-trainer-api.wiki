@@ -1,6 +1,6 @@
 Pawty Trainer Backend Wiki on GraphQL
 
-Query for one user:
+Query for one specific user record:
 ````
 query {
   user(
@@ -13,7 +13,7 @@ query {
 
 ````
 
-Query for multiple users:
+Query for all users records:
 ````
 query {
   users {
@@ -23,7 +23,7 @@ query {
 }
 ````
 
-Query for one dog:
+Query for one specific dog record:
 ````
 query {
   dog(id: "#{dog.id}") {
@@ -39,7 +39,7 @@ query {
 }
 ````
 
-Query for multiple dogs:
+Query for all dogs records:
 ````
 query {
   dogs {
@@ -55,7 +55,7 @@ query {
 }
 ````
 
-Query for one specific event:
+Query for one specific event record:
 ````
 query {
   event(id: "#{event1.id}") {
@@ -77,7 +77,7 @@ query {
 }
 ````
 
-Query for multiple events:
+Query for all events records:
 ````
 query {
   events {
