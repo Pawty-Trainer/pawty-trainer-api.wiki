@@ -46,7 +46,7 @@ Update a dog:
 mutation {
   updateDog(
     input: { 
-      id: #{@dog.id}, 
+      id: #{dog.id}, 
       name: "Fido", 
       age: "3", 
       breed: "Aussie"
@@ -69,7 +69,7 @@ Delete a dog record:
 mutation {
   destroyDog(
     input: {
-      id: #{@dog.id}
+      id: #{dog.id}
     }
   ) {
       id
@@ -83,7 +83,7 @@ mutation {
   createEvent(
     input: {
       name: "Potty training"
-      dogId: #{@dog.id}
+      dogId: #{dog.id}
       completed: false
       eventDatetime: "2021-08-27"
     }
@@ -113,7 +113,7 @@ Update an event:
 mutation {
   updateEvent(
     input: { 
-      id: #{@event.id}, 
+      id: #{event.id}, 
       name: "run", 
       completed: false, 
       eventDatetime: "2001-09-11"}) {
@@ -141,7 +141,7 @@ Destroy an event record:
 mutation {
   destroyEvent(
     input: {
-      id: #{@event.id}
+      id: #{event.id}
     }
   ) {
       id
