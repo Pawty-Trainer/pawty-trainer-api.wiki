@@ -60,14 +60,14 @@ Query for one specific event:
 query {
   event(id: "#{event1.id}") {
     id
+    name
+    completed
+    eventDatetime
     dogId
     dog {
       name
       breed
       age
-      name
-      completed
-      eventDatetime
       userId
       user {
         name
