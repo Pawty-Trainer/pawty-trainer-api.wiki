@@ -1,4 +1,4 @@
-Pawty Trainer Backend Wiki on GraphQL
+# Pawty Trainer Backend Wiki on GraphQL
 
 Query for one specific user record:
 ````
