@@ -1,6 +1,6 @@
-Pawty Trainer Backend GraphQL Mutations
+# Pawty Trainer Backend GraphQL Mutations
 
-Create a user record:
+## Create a user record:
 ````
 mutation {
   createUser(
@@ -16,7 +16,7 @@ mutation {
 }
 ````
 
-Create a dog record:
+## Create a dog record:
 ````
 mutation {
   createDog(
@@ -41,7 +41,7 @@ mutation {
 }
 ````
 
-Update a dog record:
+## Update a dog record:
 ````
 mutation {
   updateDog(
@@ -64,7 +64,7 @@ mutation {
 }
 ````
 
-Delete a dog record:
+## Delete a dog record:
 ````
 mutation {
   destroyDog(
@@ -77,7 +77,7 @@ mutation {
 }
 ````
 
-Create an event record:
+## Create an event record:
 ````
 mutation {
   createEvent(
@@ -108,7 +108,7 @@ mutation {
 }
 ````
 
-Update an event record:
+## Update an event record:
 ````
 mutation {
   updateEvent(
@@ -136,7 +136,7 @@ mutation {
 }
 ````
 
-Delete an event record:
+## Delete an event record:
 ````
 mutation {
   destroyEvent(
