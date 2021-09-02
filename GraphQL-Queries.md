@@ -1,16 +1,27 @@
 # Pawty Trainer Backend Wiki on GraphQL
 
-Query for one specific user record:
+## Query for one specific user record:
 ````
 query {
   user(
-    id: "#{user.id}"
+    id: "1"
   ) {
       id
       name
     }
 }
+````
 
+### Response to request for one specific user record:
+````
+{
+  "data": {
+    "user": {
+      "id": "1",
+      "name": "Sheev Palpatine"
+    }
+  }
+}
 ````
 
 Query for all users records:
