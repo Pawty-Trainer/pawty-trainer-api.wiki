@@ -58,7 +58,7 @@ query {
 ## Query / request for one specific dog record:
 ````
 query {
-  dog(id: "#{dog.id}") {
+  dog(id: "1") {
     id
     name
     breed
@@ -164,10 +164,10 @@ query {
 }
 ````
 
-Query for one specific event record:
+## Query for one specific event record:
 ````
 query {
-  event(id: "#{event1.id}") {
+  event(id: "1") {
     id
     name
     completed
@@ -185,8 +185,31 @@ query {
   }
 }
 ````
+### Response to query / request for one specific event record:
+````
+{
+  "data": {
+    "event": {
+      "id": "1",
+      "name": "frighten",
+      "completed": false,
+      "eventDatetime": "2021-08-27T02:01:21Z",
+      "dogId": 1,
+      "dog": {
+        "name": "Teddy",
+        "breed": "Aussie",
+        "age": 92,
+        "userId": 1,
+        "user": {
+          "name": "Sheev Palpatine"
+        }
+      }
+    }
+  }
+}
+````
 
-Query for all events records:
+## Query / request for all events records:
 ````
 query {
   events {
@@ -205,5 +228,47 @@ query {
       }
     }
   }
+}
+````
+### Response to query / request for all events records:
+````
+{
+  "data": {
+    "events": [
+      {
+        "id": "1",
+        "name": "frighten",
+        "completed": false,
+        "eventDatetime": "2021-08-27T02:01:21Z",
+        "dogId": 1,
+        "dog": {
+          "name": "Teddy",
+          "breed": "Aussie",
+          "age": 92,
+          "userId": 1,
+          "user": {
+            "name": "Sheev Palpatine"
+          }
+        }
+      },
+      {
+        "id": "2",
+        "name": "dedicate",
+        "completed": false,
+        "eventDatetime": "2021-08-26T18:36:03Z",
+        "dogId": 1,
+        "dog": {
+          "name": "Teddy",
+          "breed": "Aussie",
+          "age": 92,
+          "userId": 1,
+          "user": {
+            "name": "Sheev Palpatine"
+          }
+        }
+      },
+      ....
+    }
+  ]
 }
 ````
