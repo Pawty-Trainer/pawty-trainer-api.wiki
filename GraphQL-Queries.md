@@ -1,6 +1,6 @@
 # Pawty Trainer Backend Wiki on GraphQL
 
-## Query for one specific user record:
+## Query / request for one specific user record:
 ````
 query {
   user(
@@ -11,8 +11,7 @@ query {
     }
 }
 ````
-
-### Response to request for one specific user record:
+### Response to query / request for one specific user record:
 ````
 {
   "data": {
@@ -24,7 +23,7 @@ query {
 }
 ````
 
-Query for all users records:
+## Query for all users records:
 ````
 query {
   users {
@@ -33,8 +32,30 @@ query {
   }
 }
 ````
+### Response to query / request for all users records:
+````
+{
+  "data": {
+    "users": [
+      {
+        "id": "1",
+        "name": "Sheev Palpatine"
+      },
+      {
+        "id": "2",
+        "name": "Poe Dameron"
+      },
+      {
+        "id": "3",
+        "name": "Maz Kanata"
+      },
+      ....
+    }
+  ]
+}
+````
 
-Query for one specific dog record:
+## Query / request for one specific dog record:
 ````
 query {
   dog(id: "#{dog.id}") {
@@ -49,8 +70,25 @@ query {
   }
 }
 ````
+### Response to query / request for one specific dog record:
+````
+{
+  "data": {
+    "dog": {
+      "id": "1",
+      "name": "Teddy",
+      "breed": "Aussie",
+      "age": 92,
+      "userId": 1,
+      "user": {
+        "name": "Sheev Palpatine"
+      }
+    }
+  }
+}
+````
 
-Query for all dogs records:
+## Query / request for all dogs records:
 ````
 query {
   dogs {
@@ -63,6 +101,66 @@ query {
       name
     }
   }
+}
+````
+### Response to query / request for all dogs records:
+````
+{
+  "data": {
+    "dogs": [
+      {
+        "id": "2",
+        "name": "Daisy",
+        "breed": "Appenzeller",
+        "age": 14,
+        "userId": 1,
+        "user": {
+          "name": "Sheev Palpatine"
+        }
+      },
+      {
+        "id": "3",
+        "name": "Murphy",
+        "breed": "Cocker Spaniel",
+        "age": 16,
+        "userId": 1,
+        "user": {
+          "name": "Sheev Palpatine"
+        }
+      },
+      {
+        "id": "4",
+        "name": "Spike",
+        "breed": "Labrador",
+        "age": 21,
+        "userId": 1,
+        "user": {
+          "name": "Sheev Palpatine"
+        }
+      },
+      {
+        "id": "5",
+        "name": "Sugar",
+        "breed": "English Hound",
+        "age": 18,
+        "userId": 1,
+        "user": {
+          "name": "Sheev Palpatine"
+        }
+      },
+      {
+        "id": "6",
+        "name": "Cooper",
+        "breed": "Coonhound",
+        "age": 18,
+        "userId": 2,
+        "user": {
+          "name": "Poe Dameron"
+        }
+      },
+      ....
+    }
+  ]
 }
 ````
 
